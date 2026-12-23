@@ -1,4 +1,4 @@
-# CYD Pocket Launcher
+# CYD Pocket PHONE
 
 A phone-inspired touchscreen launcher for the **ESP32-2432S028Rv3** Cheap Yellow Display (CYD). It includes a paged Home screen, an app catalog, file and media tools, and a small block-based editor for making projects directly on the board.
 
